@@ -1,0 +1,18 @@
+# 大模型、LangChain、向量库相关
+langchain==0.2.10
+langchain-chroma==0.1.2
+langchain-community==0.2.9
+transformers==4.41.2
+accelerate==0.31.0
+sentence-transformers==2.7.0
+
+# 文档解析
+pypdf==4.2.0
+python-docx==0.8.11
+
+# 模型运行
+torch==2.3.0
+
+# Web接口服务
+fastapi==0.111.0
+uvicorn==0.29.0
